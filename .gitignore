@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+jetson/.env
+
+# PlatformIO 編譯產物
+controller/.pio/build/
+controller/.pio/libdeps/

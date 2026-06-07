@@ -1,0 +1,7 @@
+pyserial
+pymongo
+requests
+streamlit
+pandas
+anthropic
+python-dotenv
